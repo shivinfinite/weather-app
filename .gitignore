@@ -1,0 +1,20 @@
+# ===== BACKEND =====
+backend/node_modules/
+backend/.env
+backend/.env.local
+backend/.env.production
+
+# ===== FRONTEND =====
+frontend/node_modules/
+frontend/.env
+frontend/.env.local
+frontend/dist/
+frontend/build/
+
+# ===== OS Files =====
+.DS_Store
+Thumbs.db
+
+# ===== Logs =====
+*.log
+npm-debug.log*
